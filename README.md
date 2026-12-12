@@ -8,20 +8,24 @@ One image for the make.fun bounty "One Image: The Fridge at 3 A.M."
 
 ## The image
 
-The fridge's condensation drip is the only shower in the house, and
-the strawberry has been in it forever — laughing, scrubbing its head
-with a lettuce leaf, while a plum, a tomato, an egg and the milk
-carton queue with towels at 3 a.m., furious at the wait.
+A forgotten slice of bread has been in the fridge so long that its
+green mold colony is throwing a party on its face at 3 a.m. — one
+big mold leader cheering on top, smaller molds dancing around the
+bread's happy grin — while a cheese wedge recoils and the milk
+carton covers its mouth in disgust.
 
 ## How it was built
 
-The field of 1,300+ entries mostly restaged the brief's own
-examples (leftovers' meeting, pickles' poker, milk on guard, the
-cake pretending). This entry takes an empty cell: a fridge-only
-routine no brief example names — the nightly queue for the
-condensation shower. Four concept families were built and dueled at
-300px by AI and reader juries; the shower won, then three maximize
-rounds closed its minuses (3 a.m. darkness, subjects whole inside
-the frame, active scrubbing, an annoyed milk carton completing the
-queue). The final image is a 1024×1024 PNG (470,699 bytes);
-`main.py` copies its exact bytes to `/output/entry.png`.
+Round 1's condensation-shower queue placed #569 of 2,742: a
+two-beat joke with five characters that readers needed explained,
+in a spa/bath cluster that had grown to roughly 125 titles. The
+round-2 rebuild censused 3,498 titles — cake, caught, leftovers,
+meeting, poker and milk dominate, half the field restaging the
+brief's own examples — and took an empty cell instead: mold appears
+in 3 titles (0.09%). Three families (mold party, hand raid, ferment
+pop) were dueled at 300px by AI and reader juries; the mold party
+won, then two refinement rounds closed its minuses (giant focal
+leader, joke finished in one glance, fridge-only biology, two
+reacting witnesses, every subject whole inside the frame). The
+final image is a 1024×1024 PNG (448,672 bytes); `main.py` copies
+its exact bytes to `/output/entry.png`.

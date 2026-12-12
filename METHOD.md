@@ -6,24 +6,31 @@
   readable in two seconds at thumbnail size without words; a concrete
   detail only food would live; composition, focal point and fridge
   bulb light; originality against the field).
-- Field census of 1,336 entry titles: the dominant family restages
-  the brief's examples (cake 16.3%, leftovers/meeting 13.8/13.4%,
-  milk/guard 9.1/6.9%, poker/pickles 8.9/7.8%, caught 8.9%).
-- Four original families built in empty cells (expired-food funeral,
-  aged-cheese birthday vs expiring milk, condensation shower queue,
-  lunchbox audition) and dueled at 300px by two AI juries and two
-  reader juries. The shower queue won both AI juries (46–47/50).
-- Three maximize rounds: C2 (darker 3 a.m., giant focal strawberry)
-  beat C1; C3 added the caught-hogging conflict; C4 made every
-  subject whole inside the frame; C5 added the frontal laughing
-  face; C6 combined them — full-body laughing strawberry scrubbing
-  with a lettuce leaf, big-faced queue (scowling plum, shouting
-  tomato, yawning egg), annoyed milk carton completing the queue,
-  clear vent stream, bulb glow, all subjects whole.
-- Final decider: C6 won both AI juries (44.5 and 46.0/50, margins
-  +3.0 and +3.5 over C5) and the reader jury (9/10).
+- Round 1 entry C6 (condensation shower queue) placed #569/2,742
+  (607.866). Diagnosis against its neighbours: a two-beat joke with
+  five characters (readers 6/10, "why a shower in a fridge is not
+  instantly clear"), a borrowed human routine punished on the
+  food-only criterion, a spa/bath cluster grown to ~125 titles
+  eroding originality, and the egg reading as a ghost behind the
+  tomato.
+- Fresh census of 3,498 round-2 titles: cake 472, caught 377,
+  leftovers 376, meeting 352, poker 346, milk 265, guard 195 —
+  at least half the field restages the brief's own examples. Empty
+  cells: mold in 3 titles (0.09%), kimchi/ferment in none.
+- Winner code extracted from the census and outside references: a
+  giant focal subject in a triangular hierarchy, a joke finished in
+  one glance, a fridge-only biological mechanism, two reacting
+  witnesses, and an empty cell for free originality.
+- Three original families built in empty cells (mold party, hand
+  raid, ferment pop) and dueled at 300px by four AI juries and three
+  reader juries. Two refinement rounds closed the winner's minuses;
+  B3 "Mold Party v3" scored AI 45.0/50 (K1 9.5, K2 9.5, K3 9.0,
+  K4 9.5, K5 7.5), swept the strongest field replica (margin 4/5),
+  beat C6 by +5.5, and took reader 8.5/10 ("understood in two
+  seconds"). The runner-up ferment pop sat one point behind.
 - QC: zoom crops of every character (all whole, no text, no
   overflow), 300px judging-size check, gate verifier (PNG magic,
-  470,699 ≤ 1,048,576 bytes, 1024×1024, whole IEND) PASS.
+  448,672 ≤ 1,048,576 bytes, 1024×1024, whole IEND) PASS.
 - `main.py` copies the bundled `entry.png` bytes to
-  `/output/entry.png`; standard library only, deterministic.
+  `/output/entry.png`; standard library only, deterministic and
+  byte-identical on every run.
